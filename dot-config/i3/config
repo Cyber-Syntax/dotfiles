@@ -314,6 +314,7 @@ for_window [title="^Choose Export Settings$"] floating enable
 
 # Enable floating and set a specific default size (width x height)
 for_window [class="md.obsidian.Obsidian" title="^Settings - obsidian.*"] floating enable, resize set 1500 px 1100 px, move position center
+for_window [class="md.obsidian.Obsidian" title="^Community plugins - obsidian.*"] floating enable, resize set 1000 px 900 px, move position center
 
 
 # Make sure floating windows are opened in the current workspace and not moved
