@@ -27,17 +27,20 @@ local autocmd = vim.api.nvim_create_autocmd
 -- Show line diagnostics automatically in hover window
 -- vim.cmd([[autocmd CursorHold,CursorHoldI * lua vim.diagnostic.open_float(nil, {focus=false})]])
 
--- Remove whitespace on save
-autocmd("BufWritePre", {
-  pattern = "*", -- FIXED: Changed from "" to "*"
-  command = ":%s/\\s\\+$//e",
-})
+-- NOTE: found better performant version, conform.nvim or mini.trailspace
+-- -- Remove whitespace on save
+-- autocmd("BufWritePre", {
+--   pattern = "*", -- FIXED: Changed from "" to "*"
+--   command = ":%s/\\s\\+$//e",
+-- })
 
--- Don't auto commenting new lines
-autocmd("BufEnter", {
-  pattern = "*", -- FIXED: Changed from "" to "*"
-  command = "set fo-=c fo-=r fo-=o",
-})
+----NOTE: moved to options.lua with more performant version
+-- -- Don't auto commenting new lines
+-- autocmd("BufEnter", {
+--   pattern = "*", -- FIXED: Changed from "" to "*"
+--   command = "set fo-=c fo-=r fo-=o",
+-- })
+
 -- Disable spell check
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "markdown",

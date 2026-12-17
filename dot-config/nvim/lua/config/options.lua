@@ -53,6 +53,10 @@ vim.opt.guicursor = "n-v-c:block,i-ci-ve:ver100-Cursor,r-cr:hor20"
 --TESTING: not show noice insert/visual/normal mode notify
 vim.opt.showmode = false
 
+--TESTING:: moved from autocmd to here for more performant version instead of bufenter
+-- Don't auto commenting new lines
+vim.opt.formatoptions:remove({ "c", "r", "o" })
+
 -- vim.lsp.inlay_hint(0, false)
 -- Those already default
 -- local opt = vim.opt

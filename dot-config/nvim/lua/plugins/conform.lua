@@ -10,6 +10,8 @@ return {
       sh = { "shfmt" },
       markdown = { "prettier", "markdownlint-cli2", "markdown-toc" },
       ["markdown.mdx"] = { "prettier", "markdownlint-cli2", "markdown-toc" },
+      -- The "_" key acts as a fallback for ALL filetypes
+      ["_"] = { "trim_whitespace" },
     },
     formatters = {},
   },

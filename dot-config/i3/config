@@ -233,7 +233,6 @@ assign [class="^dev.zed.Zed$"] 1
 # 3
 assign [class="^freetube$"] 3
 assign [class="^signal$"] 3
-assign [class="^Thunar$"] 3
 # 4
 assign [class="^superproductivity$"] 4
 # 5
@@ -291,6 +290,8 @@ client.background       #f0f0f0
 # do not focus window opened by peek.nvim for neovim markdown preview
 no_focus [title="^Peek preview$"]
 
+
+
 # open terminal split view always
 for_window [class="^(alacritty|xterm|ghostty|kitty)$"] layout split
 
@@ -307,6 +308,13 @@ for_window [window_type="dialog"]                       floating enable
 for_window [window_type="menu"]                         floating enable
 for_window [window_type="Dunst"]                        floating enable
 for_window [title="^Zed — Settings$"] floating enable
+
+# for gnucash
+for_window [title="^Choose Export Settings$"] floating enable
+
+# Enable floating and set a specific default size (width x height)
+for_window [class="md.obsidian.Obsidian" title="^Settings - obsidian.*"] floating enable, resize set 1500 px 1100 px, move position center
+
 
 # Make sure floating windows are opened in the current workspace and not moved
 for_window [floating] move container to workspace current, focus
