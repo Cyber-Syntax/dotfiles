@@ -221,14 +221,15 @@ workspace_layout tabbed
 
 # SPECIFIC APPS START SPECIFIC WORKSPACE
 #
-# 1
-assign [class="^zen$"] 1
-assign [class="^Brave-browser$"] 1
-assign [class="^Chromium-browser$"] 1
 # 2
-assign [class="^Code$"] 2
-assign [class="^com.microsoft.VSCode$"] 2
-assign [class="^dev.zed.Zed$"] 2
+assign [class="^zen$"] 2
+assign [class="^Brave-browser$"] 2
+assign [class="^Chromium-browser$"] 2
+# 1
+# assign [class="reasonix-studio-electron$"] 1
+assign [class="^Code$"] 1
+assign [class="^com.microsoft.VSCode$"] 1
+assign [class="^dev.zed.Zed$"] 1
 # 3
 assign [class="^freetube$"] 3
 assign [class="^signal$"] 3

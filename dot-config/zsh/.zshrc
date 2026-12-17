@@ -1,3 +1,4 @@
+# zmodload zsh/zprof
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.config/oh-my-zsh"
 export ZSH_CUSTOM="$HOME/.config/oh-my-zsh/custom"
@@ -46,7 +47,7 @@ setopt HIST_REDUCE_BLANKS   # remove superfluous blanks from history items
 setopt INC_APPEND_HISTORY   # save history entries as soon as they are entered
 setopt SHARE_HISTORY        # share history between different instances of the shell
 setopt AUTO_CD              # cd by typing directory name if it's not a command
-setopt CORRECT_ALL          # autocorrect commands
+# setopt CORRECT_ALL          # autocorrect commands
 setopt AUTO_LIST            # automatically list choices on ambiguous completion
 setopt AUTO_MENU            # automatically use menu completion
 setopt ALWAYS_TO_END        # move cursor to end if word had one match
@@ -54,6 +55,21 @@ setopt ALWAYS_TO_END        # move cursor to end if word had one match
 zstyle ':completion:*' menu select                                          # select completions with arrow keys
 zstyle ':completion:*' group-name ''                                        # group results by category
 zstyle ':completion:::::' completer _expand _complete _ignored _approximate #enable approximate matches for completion
+
+#TESTING: fixing nvm problem that took 2 second on startups
+export NVM_DIR="$HOME/.config/nvm"
+zstyle ':omz:plugins:nvm' lazy yes
+
+# TESTING: trying to fix dsh install needed every time for every new zsh session
+zstyle ':omz:plugins:nvm' lazy-cmd dsh
+
+#TESTING: nvm select alpha sometimes, make sure select lts
+export NVM_ONLY="lts,non-lts"
+
+# export NVM_DIR="$HOME/.config/nvm"
+# [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+# [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
 
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(
@@ -69,6 +85,7 @@ plugins=(
   copypath
   copybuffer
   uv
+  nvm
   # vi-mode # this cause issue with dirhistory
 )
 
@@ -192,8 +209,8 @@ alias duh="du -sh * | sort -h"
 alias duhdot="du -sh .[^.]* | sort -h"
 alias lsblk_list="lsblk -o NAME,FSTYPE,MOUNTPOINT,LABEL,SIZE,FSUSED,FSUSE%,TYPE,PARTLABEL"
 
-# command auto-correction.
-ENABLE_CORRECTION="true"
+# # command auto-correction.
+# ENABLE_CORRECTION="true"
 
 # -------------------------------------------------------------------
 # USER CONFIGURATION
@@ -267,6 +284,7 @@ fi
 # uv auto completions
 eval "$(uv generate-shell-completion zsh)"
 
-export NVM_DIR="$HOME/.config/nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+# opencode
+export PATH=/home/developer/.opencode/bin:$PATH
+# zprof

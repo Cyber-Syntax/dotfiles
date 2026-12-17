@@ -29,13 +29,13 @@ local autocmd = vim.api.nvim_create_autocmd
 
 -- Remove whitespace on save
 autocmd("BufWritePre", {
-  pattern = "",
+  pattern = "*", -- FIXED: Changed from "" to "*"
   command = ":%s/\\s\\+$//e",
 })
 
 -- Don't auto commenting new lines
 autocmd("BufEnter", {
-  pattern = "",
+  pattern = "*", -- FIXED: Changed from "" to "*"
   command = "set fo-=c fo-=r fo-=o",
 })
 -- Disable spell check
