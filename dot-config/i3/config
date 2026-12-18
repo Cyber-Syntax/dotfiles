@@ -84,7 +84,8 @@ exec_always --no-startup-id $HOME/.config/polybar/launch.sh &
 floating_modifier Mod4
 
 ## Default Apps ##
-set $TERM ghostty
+# set $TERM ghostty
+set $TERM alacritty
 set $FILE_MANAGER thunar
 
 bindsym Mod4+Return exec $TERM
