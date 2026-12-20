@@ -34,7 +34,8 @@ exec --no-startup-id numlockx on &
 exec --no-startup-id gammastep -c ~/.config/gammastep/config.ini &
 
 #NOTE: if systray icon missing; enable it from xfce4-power-manager-settings
-exec --no-startup-id xfce4-power-manager --daemon &
+# exec --no-startup-id xfce4-power-manager --daemon &
+exec_always --no-startup-id xfce4-power-manager --daemon &
 # custom app/scripts
 exec_always --no-startup-id ~/Documents/repositories/my-repos/WallpaperChanger/main.py &
 exec --no-startup-id easyeffects --hide-window --service-mode &

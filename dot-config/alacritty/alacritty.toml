@@ -23,7 +23,7 @@ normal = { family = "JetbrainsMono Nerd Font", style = "Regular" }
 bold = { family = "JetbrainsMono Nerd Font", style = "Bold" }
 italic = { family = "JetbrainsMono Nerd Font", style = "Italic" }
 
-size = 17.0
+size = 16.0
 
 [scrolling]
 history = 10000
