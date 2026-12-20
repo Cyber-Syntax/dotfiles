@@ -1,4 +1,8 @@
 [global]
+  # TESTING: show notif on the focused monitor via keyboard?
+  follow = keyboard
+  # TESTING: for fullscreen windows
+  layer = overlay
   monitor = 0
   # Maximum number of notification (0 means no limit)
   notification_limit = 0
