@@ -1,5 +1,6 @@
 [global]
   monitor = 0
+  # Maximum number of notification (0 means no limit)
   notification_limit = 0
 
   progress_bar = true
@@ -16,11 +17,9 @@
 
   frame_color = "#89b4fab0"
   separator_color= frame
-  scale = 1.2
   icon_corner_radius = 5
   font = "JetBrainsMono Nerd Font Mono 13"
   icon_theme = "Adwaita"
-  origin = top-center
    ### Geometry ###
 
     # dynamic width from 0 to 300
@@ -40,8 +39,6 @@
     # Scale factor. It is auto-detected if value is 0.
     scale = 0
 
-    # Maximum number of notification (0 means no limit)
-    notification_limit = 20
 
 
   offset = 0
@@ -70,7 +67,7 @@
   mouse_right_click = close_all
 
 [fullscreen_show_critical]
-    msg_urgency = normal
+    msg_urgency = critical
     fullscreen = show
 
 [urgency_low]
@@ -89,5 +86,5 @@
   background = "#1e1e2eb0"
   foreground = "#cdd6f4"
   frame_color = "#fab387b0"
-  timeout = 15
+  timeout = 0
   override_pause_level = 40
